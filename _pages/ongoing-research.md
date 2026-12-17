@@ -38,6 +38,7 @@ Submitted. [Preprint](https://zenodo.org/records/21290522)
 
 **Selection, additionality and spillovers of cocoa sustainable sourcing initiatives**
 
+**Food security effects of US biofuel mandates: ex-post cross-country analysis**
 
 {% include nav-dedupe.html %}
 {% include scroll-nav.html %}
